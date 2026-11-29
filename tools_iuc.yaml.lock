@@ -37,6 +37,7 @@ tools:
 - name: angsd
   owner: iuc
   revisions:
+  - 3fe023e25d07
   - 7b0e59047b2f
   tool_panel_section_label: Annotation
 - name: annotatemyids
@@ -131,6 +132,7 @@ tools:
   - 2babe6d5c561
   - 2dd755c1c6ff
   - 41030a6c03b7
+  - 4443b4dda2e9
   - 46ae58b1d792
   - 4e70d88adf2f
   - 602fb8e63aa7
@@ -197,6 +199,7 @@ tools:
   - 4fdabf147b39
   - 9de4eeb0023b
   - c69c02c33322
+  - d97d27030722
   - e4ad2cf041fb
   tool_panel_section_label: Annotation
 - name: chewbbaca_allelecallevaluator
@@ -204,6 +207,7 @@ tools:
   revisions:
   - 05cf96b257f7
   - 15025d7fbc5f
+  - 4b6545dc2e06
   - 77a84fa4a02b
   - 7c4f32708e80
   - 7d14a1f0af1a
@@ -215,6 +219,7 @@ tools:
   revisions:
   - 1618b3503b65
   - 220e2f7ff8bb
+  - 4464ce7b9610
   - 4e61ec4fd5f5
   - 6a6c9e46cb8b
   - 6a8df4d75f3a
@@ -228,6 +233,7 @@ tools:
   - 9a68fa4842bb
   - a707d4098f09
   - b9e4f41c9b09
+  - f2d7c0a44181
   - f502e55c34a3
   tool_panel_section_label: Annotation
 - name: chewbbaca_extractcgmlst
@@ -239,6 +245,7 @@ tools:
   - a302f0fef852
   - a3d1181467e4
   - b877dcee81b4
+  - f21066f06d17
   tool_panel_section_label: Annotation
 - name: chewbbaca_joinprofiles
   owner: iuc
@@ -248,6 +255,7 @@ tools:
   - a370301694bc
   - ddb5f11693b0
   - e3cba867efd4
+  - e9e594bf6fec
   - f16c5cfeab7d
   tool_panel_section_label: Annotation
 - name: chewbbaca_nsstats
@@ -257,6 +265,7 @@ tools:
   - 5207cb4e31a2
   - 73c54f755a31
   - 7c84b3b83def
+  - ce46ebe73dc0
   - eb91c1b90a84
   - ebbbb3265867
   tool_panel_section_label: Annotation
@@ -268,6 +277,7 @@ tools:
   - 6f7cfce9494d
   - 7035fc8b4ae3
   - 83f9f102ab85
+  - 90e08f735c10
   - d8c1dcd7418c
   tool_panel_section_label: Annotation
 - name: compleasm
@@ -286,6 +296,7 @@ tools:
 - name: coreprofiler_allele_calling
   owner: iuc
   revisions:
+  - 3835ed53fdc9
   - 3cbbbf459e8e
   - 49416e22e6da
   - 515124ba871a
@@ -299,6 +310,7 @@ tools:
   owner: iuc
   revisions:
   - adc9ab7a10ab
+  - b8754cd964c0
 - name: drhip
   owner: iuc
   revisions:
@@ -1024,6 +1036,7 @@ tools:
   owner: iuc
   revisions:
   - da22667725c7
+  - f62ee10c7f77
   tool_panel_section_label: Annotation
 - name: microsatbed
   owner: iuc
@@ -1096,6 +1109,7 @@ tools:
   - 1f5641a52664
   - 31812e7a1315
   - 578b60b1279d
+  - 96de1ae86e52
   - ded48b36f3b7
   - ef1966bcece3
   tool_panel_section_label: Annotation
@@ -1158,6 +1172,7 @@ tools:
   - 0ff17c7a18cd
   - 27dc25864cb7
   - 3b974afde673
+  - 74b030131a7b
   - 904fb55e9156
   - b3d25fae5389
   - b6ec80429d54
@@ -1249,6 +1264,7 @@ tools:
   - 809e42326fc2
   - 91887494eb97
   - 9b2b122d0415
+  - 9e5894291f21
   - a9098353ae22
   - dbe2b2204555
   - e88a7de55d6e
@@ -1264,6 +1280,7 @@ tools:
 - name: socru
   owner: iuc
   revisions:
+  - 72169ae89c12
   - ce0c9fe32e04
   tool_panel_section_label: Annotation
 - name: spaln
@@ -1911,6 +1928,7 @@ tools:
   - 8e422c873d02
   - 936a1edffce8
   - 9491362ac1cd
+  - e33805ae8168
   - eca7d3a0c5f2
   tool_panel_section_label: Assembly
 - name: pretext_map
@@ -1920,6 +1938,7 @@ tools:
   - 056f86469460
   - 0d0e8d0691c8
   - 2b16ba799da9
+  - 67c0b6ecddc8
   - 7087d9a23185
   - 7c2e9bc2123b
   - 8fef980d48b5
@@ -2205,6 +2224,7 @@ tools:
   - 6f4c8ad6ea01
   - 8bedb8218eaa
   - 8f631679571f
+  - b34e9eeb39cf
   - ced385aa976d
   tool_panel_section_label: Assembly
 - name: trycycler_consensus
@@ -2217,6 +2237,7 @@ tools:
   - a7ed21de23fe
   - d40ed4eb0c0e
   - e59bee4565b3
+  - e6c2cf36b215
   tool_panel_section_label: Assembly
 - name: trycycler_partition
   owner: iuc
@@ -2224,6 +2245,7 @@ tools:
   - 4688ae3b49b5
   - 6dd935e4984b
   - 7673a6c920b2
+  - 7e16def914a5
   - 80a17897564d
   - b23249f81bc4
   - c9dca11222a6
@@ -2240,11 +2262,13 @@ tools:
   - b833dd2de66b
   - cb1e3db43020
   - ed312479d9eb
+  - ee24ea59e322
   tool_panel_section_label: Assembly
 - name: trycycler_subsample
   owner: iuc
   revisions:
   - 05bd7504fdb2
+  - 2178ac72a9e5
   - 2628f6790eda
   - 383bb5ad32e2
   - 52d46473e265
@@ -3271,6 +3295,7 @@ tools:
   - a626e8c0e1ba
   - a935cbdf1c0e
   - b2e9a56e5259
+  - bca43867b6f4
   - c59d48774d03
   - d60c3f704da0
   - dbf9c561ef29
@@ -3954,6 +3979,7 @@ tools:
 - name: rasusa
   owner: iuc
   revisions:
+  - 7486a70dcdd1
   - 98b25bd0a0b6
   - ab762feb3b1c
   - add156116c63
@@ -4636,6 +4662,7 @@ tools:
 - name: jvarkit_wgscoverageplotter
   owner: iuc
   revisions:
+  - 7fad80299572
   - ac048a34cac3
   tool_panel_section_label: Graph/Display Data
 - name: maplot
@@ -4674,6 +4701,7 @@ tools:
   - 6c571966cfb9
   - 7c9417381ad5
   - 9ec9c22767c8
+  - bbc035c67df6
   - c4fb391275a0
   - cfc412b91a57
   - da25e82a51a8
@@ -4791,6 +4819,7 @@ tools:
   - 952abbc4b1de
   - 989cec209ba2
   - b53973719d7b
+  - e0bf4c323e9d
   - ee745fbe9f14
   - fb7068d30ec9
   - fb981b15ccef
@@ -4798,6 +4827,7 @@ tools:
 - name: hicexplorer_chicdifferentialtest
   owner: bgruening
   revisions:
+  - 047e75f47337
   - 1e52af48d34e
   - 57aeaf6b237d
   - 7157e98ec11a
@@ -4816,6 +4846,7 @@ tools:
   - 0671a38a29d5
   - 163fd744e235
   - 23b8d6b8960c
+  - 8287cffbc375
   - cab616fe7e64
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_chicplotviewpoint
@@ -4828,6 +4859,7 @@ tools:
   - 43c24d0bd463
   - 46793007f090
   - 61e2d34c5b99
+  - 84ebde3dbe86
   - ae8bf5420df2
   - b9ab56aecd18
   - dbf82dd7bdb3
@@ -4843,6 +4875,7 @@ tools:
   - 9ea228a9afc8
   - a63e9713c39d
   - b892fa1fcaec
+  - d2d5a1a5ce83
   - db4a82804126
   - fadd03fbc4f5
   - feb7f62a0ff9
@@ -4859,6 +4892,7 @@ tools:
   - 6bc82c6d6620
   - 6ef732512682
   - 7668fac6cc3a
+  - d637779642e3
   - e9cf8387e386
   - f8320df1866b
   tool_panel_section_label: HiCExplorer
@@ -4869,6 +4903,7 @@ tools:
   - 40fee49bc6c3
   - 68c92dfd03d7
   - 6d76e532b669
+  - 888a4e836566
   - '889194374660'
   - 8fb584526458
   - 90d52ca89318
@@ -4880,6 +4915,7 @@ tools:
 - name: hicexplorer_chicviewpointbackgroundmodel
   owner: bgruening
   revisions:
+  - 462f7a0c85f6
   - 628259b7ffb4
   - 83570b36593e
   - 91abc3b2e948
@@ -4894,6 +4930,7 @@ tools:
 - name: hicexplorer_hicadjustmatrix
   owner: bgruening
   revisions:
+  - 1151da933afd
   - 2dccb6bb0add
   - 733162fae8b0
   - 74b3932d0836
@@ -4912,6 +4949,7 @@ tools:
   - 63c8377c58b3
   - 7066a1eda176
   - 8286e361f89c
+  - 892443009ffc
   - 9c004f11ebe4
   - b05f662f9f35
   - ccd1d3013827
@@ -4926,6 +4964,7 @@ tools:
   revisions:
   - 03d7978293fe
   - 0ec8d77d1833
+  - 1a21b8444747
   - 2818b428a5c5
   - 4b6a36c18e5e
   - 8a11d70b6cd8
@@ -4950,12 +4989,14 @@ tools:
   - 9edf8894a22d
   - a4c13ddcc8ee
   - d9967770de96
+  - dae4cf95691d
   - ed2cca6b5de4
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicbuildmatrixmicroc
   owner: bgruening
   revisions:
   - 0c22e9361298
+  - 7bbea5b6154e
   - d50fb8ae7e11
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hiccomparematrices
@@ -4972,6 +5013,7 @@ tools:
   - a0ab04565c73
   - a54c1b5698fa
   - c48c29d59359
+  - dea3f41d2656
   - e03780179ee5
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hiccompartmentspolarization
@@ -4985,6 +5027,7 @@ tools:
   - 8d764e8acdf5
   - a315574104c6
   - bd6e26c47853
+  - bdf5f2a9128c
   - c6f32406aa3c
   - ed3dea19c464
   tool_panel_section_label: HiCExplorer
@@ -4997,6 +5040,7 @@ tools:
   - 2f62a87d4017
   - 3b15581e7ca7
   - 3e598b8e72e7
+  - 5bc3e1ae21be
   - 835d4d727688
   - a83732c79949
   - c0737631eea1
@@ -5008,6 +5052,7 @@ tools:
   - 1e622e371512
   - 30d7390bc918
   - 5443b2b1165f
+  - 5710678db4bf
   - 62b720dceb56
   - 9949f055db84
   - c543c41377dd
@@ -5029,6 +5074,7 @@ tools:
   - 5df41deff008
   - 5faa9d3839d0
   - 5fe7376d9ff0
+  - 61ddd95c5671
   - bab2fa7355d9
   - cd40ca76865a
   - e89d515c3594
@@ -5042,6 +5088,7 @@ tools:
   - 18bf75bf5d67
   - 2d1f9759fa0e
   - 5759cd7db0d1
+  - 6a3f6054eb24
   - bf9379529c3e
   - c3f9037423bd
   - ce8d154fc6b5
@@ -5052,6 +5099,7 @@ tools:
   owner: bgruening
   revisions:
   - 07dd436ea686
+  - 304782b9a927
   - 5b245b3ded3f
   - 5dfba24d7bdd
   - 608538d083a2
@@ -5061,6 +5109,7 @@ tools:
 - name: hicexplorer_hicfindrestrictionsites
   owner: bgruening
   revisions:
+  - 0bac967bb5d7
   - 3c03ddb45833
   - 3f552d62a93a
   - 430acc59e883
@@ -5077,6 +5126,7 @@ tools:
   revisions:
   - 11de0d28ab30
   - 1d9b575fe97d
+  - 1f40790a27c8
   - 5746d61f0a91
   - 6b7987d22eab
   - 6bda631b9239
@@ -5095,12 +5145,14 @@ tools:
   - 409396ea5cf0
   - 7f7c6ead2d0d
   - 89fb1aab755b
+  - 9a02ac4d4f6e
   - bb8849fca57c
   - dde6b320a34b
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicinfo
   owner: bgruening
   revisions:
+  - 1a4407c082b5
   - 3a74a441b11f
   - 51e40e9b6c3c
   - 58293f858e2d
@@ -5116,6 +5168,7 @@ tools:
   owner: bgruening
   revisions:
   - 32173084d53f
+  - 3f55296daae6
   - 55b013e59018
   - c261b6b05ee3
   - eddb1f249f6c
@@ -5128,12 +5181,14 @@ tools:
   - 6f725a516914
   - b376ef118807
   - b6b8c8672756
+  - d4a950e80002
   - ee33791e32dc
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicmergeloops
   owner: bgruening
   revisions:
   - 1511a8ebe906
+  - 2e49393b7d35
   - 420868438a99
   - 49b82255b72f
   - 59d3fa4c16f5
@@ -5149,6 +5204,7 @@ tools:
   revisions:
   - 03dd3c16ae4e
   - 11fa44ee0603
+  - 25c8de0997f8
   - 49c8055f6830
   - 4d511437b1e5
   - 6bb9545b7c68
@@ -5164,6 +5220,7 @@ tools:
   owner: bgruening
   revisions:
   - 05257e5d5016
+  - 200bd8e07e72
   - 2aa5b6b65197
   - 483e507c8d42
   - 4f36f2d51d33
@@ -5182,6 +5239,7 @@ tools:
   - 3b5b54ed6392
   - 3ed8e85f4f4c
   - 41dbf4d162a2
+  - 699b025bac5e
   - 77919cc3618e
   - 9110539fa171
   - b03f8b95b08c
@@ -5195,6 +5253,7 @@ tools:
   revisions:
   - 0dff8b5011c0
   - 16a8d1688c65
+  - 333c4b2f2581
   - 5ae69a0a33bf
   - 5fb461d15c31
   - 8f4b98b0f9a9
@@ -5210,6 +5269,7 @@ tools:
   - 06ced663d24f
   - 11f39d7f6c64
   - 34dc1acfcc62
+  - 542194debf19
   - 6326cd29c1c3
   - 6abd5817e0cd
   - 8c1ac76d7063
@@ -5232,6 +5292,7 @@ tools:
   - a9050bffb50c
   - b553d14a7845
   - b63363075c2e
+  - e615ba01865a
   - eb3a1b9a1c3c
   - f741330d4a71
   - fe13295d0329
@@ -5247,6 +5308,7 @@ tools:
   - b4e780e93c91
   - b75f87deaa15
   - beb5b5917d2f
+  - d6af18556a1b
   - ec91f79c59bb
   - ff9f5d335041
   tool_panel_section_label: HiCExplorer
@@ -5265,12 +5327,14 @@ tools:
   - d5c24ac2da6e
   - e285920f8585
   - eec0210589b3
+  - fc95dd19713a
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicquickqc
   owner: bgruening
   revisions:
   - 0a134c0bdb39
   - 21d859ad4502
+  - 23a221670b8d
   - 269c4246279d
   - 5cbd7a902a8d
   - 7679948176ef
@@ -5292,6 +5356,7 @@ tools:
   - 86958f9bec1b
   - c08c07412bd0
   - c4ee66c35eb6
+  - d50ba4188943
   - d78ae621fc63
   - df354ef7bb5f
   - e89bc5e38823
@@ -5319,6 +5384,7 @@ tools:
   - 9667ab8e2085
   - a4b4bb07ed14
   - ae9cc6dbfaca
+  - c7ee75442b80
   - dc25d1f9927b
   - f36828ebdc54
   - ff11c08dc0d0
@@ -5334,6 +5400,7 @@ tools:
   - 61754e6c156d
   - 619805cff065
   - 662109a754b5
+  - ad32b4b3d438
   - cef9fb4ece1c
   - f011486cbaaa
   tool_panel_section_label: HiCExplorer
@@ -5465,6 +5532,7 @@ tools:
   - cbd605a24336
   - df40d7033a9a
   - e08b1dc0480c
+  - e6b7e0cbe25e
   - f92941d1a85e
   tool_panel_section_label: Imaging
 - name: jdeskew
@@ -5512,6 +5580,7 @@ tools:
 - name: chopin2
   owner: iuc
   revisions:
+  - 8ea9dc1b0bd9
   - ee6c2152e092
   tool_panel_section_label: Machine Learning
 - name: deepmicro
@@ -5690,6 +5759,7 @@ tools:
   revisions:
   - b93c986922ac
   - bcb6caec41eb
+  - bd34479c291e
   - c386984b135c
   - c778ef8a7806
   - d371ff7667e0
@@ -5752,6 +5822,7 @@ tools:
 - name: rgrnastar
   owner: iuc
   revisions:
+  - 090ac6a3da21
   - 0a563fd2f22e
   - 39bde80cd248
   - 3ea5a2a63fa2
@@ -5794,6 +5865,7 @@ tools:
   - 9b1940be9da1
   - a00cceb45700
   - a2f232ff85ed
+  - b830e245c413
   - b8f5f6e87f5c
   - d164ab7942cc
   - e403d27e8f24
@@ -5942,6 +6014,7 @@ tools:
 - name: mothur_taxonomy_to_krona
   owner: iuc
   revisions:
+  - 599a975715e3
   - d99e32352788
   - db30eb96ea23
   - eb51674693df
@@ -5952,18 +6025,21 @@ tools:
   - 02a42e3fa758
   - 3002931849fb
   - 3e153c67fbcd
+  - eed489dde742
   tool_panel_section_label: Metagenomic Analysis
 - name: mothur_merge_count
   owner: iuc
   revisions:
   - 6e3d1e4c9786
   - 6f6c016ce610
+  - ad823354b686
   - f8ab9e204188
   tool_panel_section_label: Metagenomic Analysis
 - name: mothur_chimera_vsearch
   owner: iuc
   revisions:
   - 3f30c8b4aaf4
+  - 4b31a92bca93
   - afb2e818a795
   - bdb4a58a2025
   tool_panel_section_label: Metagenomic Analysis
@@ -5971,6 +6047,7 @@ tools:
   owner: iuc
   revisions:
   - 1eaa80351ec9
+  - 3737c9339f5b
   - 4419e2a2d679
   - 458d9a13d2f5
   tool_panel_section_label: Metagenomic Analysis
@@ -5997,6 +6074,7 @@ tools:
 - name: samestr
   owner: iuc
   revisions:
+  - 0c91ae275f64
   - 303e095c89c6
   - 66378faa1313
   tool_panel_section_label: Metagenomic Analysis
@@ -6124,6 +6202,7 @@ tools:
   - c14c7fd4d1be
   - e50ac6ad263b
   - e9168eec404c
+  - f917d7249d43
   tool_panel_section_label: Metagenomic Analysis
 - name: ampvis2_boxplot
   owner: iuc
@@ -6131,6 +6210,7 @@ tools:
   - 0c069fc2471c
   - 22767c01e0cf
   - 3ea43408e5db
+  - 59c07113d26e
   - 5bca1feefea5
   - 69cce076e0cf
   - 6eae290d762b
@@ -6148,6 +6228,7 @@ tools:
   - 49c0d34d583f
   - 7f712eb18230
   - 943c2ae9594a
+  - 953026b7bfda
   - 96bc42baaa74
   - 9cc284833af9
   - de6156c8ef16
@@ -6161,6 +6242,7 @@ tools:
   - 8e6d236aab1c
   - cf9417375842
   - e92cdcc7dee5
+  - f359b4d13e86
   tool_panel_section_label: Metagenomic Analysis
 - name: ampvis2_export_fasta
   owner: iuc
@@ -6171,6 +6253,7 @@ tools:
   - 54ea08f9fd97
   - 61aa0f3b4d74
   - 7c3fea31765c
+  - afce38480703
   - c1fcdec30d69
   - e10b5eebd415
   - e5309c637e9d
@@ -6182,6 +6265,7 @@ tools:
   - 09bcc3d5e672
   - 0feab98f9577
   - 301a6ffaf2a2
+  - 7cc43b3ede1e
   - 8dd9cc5291e0
   - ac9564dcdb99
   - b8ecbc50af78
@@ -6204,11 +6288,13 @@ tools:
   - 7c3248a397fd
   - 9dab85e62cf2
   - a2d4da20749a
+  - bf463d60535e
   tool_panel_section_label: Metagenomic Analysis
 - name: ampvis2_load
   owner: iuc
   revisions:
   - 05d7672c6bed
+  - 231b30eda515
   - 27ac516ba719
   - 3481feabc54e
   - 5029fd9d572e
@@ -6228,6 +6314,7 @@ tools:
   - 35d71afa93f4
   - 49b97737747d
   - 78ff575ef835
+  - 958f5ddbf7dd
   - a14326f1e7df
   - c7d03a7b52d6
   - d8334b328618
@@ -6245,11 +6332,13 @@ tools:
   - 9bb9bf720e68
   - 9f5cf30f0974
   - c9143bcb2072
+  - e56273b1289f
   - fdf58654ad2d
   tool_panel_section_label: Metagenomic Analysis
 - name: ampvis2_octave
   owner: iuc
   revisions:
+  - 098492e2cacc
   - 4289db874e3c
   - 7b81221e7925
   - 9fa62bb69dc4
@@ -6273,11 +6362,13 @@ tools:
   - ad46c4548d8f
   - be1918c80d9f
   - c465a1ea3da2
+  - c7fe57dbde22
   - dc31a6f9fb2f
   tool_panel_section_label: Metagenomic Analysis
 - name: ampvis2_otu_network
   owner: iuc
   revisions:
+  - 0c2e5d8f09dd
   - 354d645455cd
   - 37a617dca128
   - 47aec96764b8
@@ -6297,6 +6388,7 @@ tools:
   - 2c21c267391c
   - 4140e26cafbc
   - 838946d86683
+  - 868b00a308f8
   - c5ccc28a2696
   - d02f4a87eb55
   - d1727ab06449
@@ -6310,6 +6402,7 @@ tools:
   - 2e69edaaa834
   - 3063daee0d8b
   - 37c1c0ba406c
+  - 421a6c09d4a4
   - 7723ef4c9163
   - 93bfcfcee5e6
   - 9f4d491ebad2
@@ -6328,6 +6421,7 @@ tools:
   - 638503db7271
   - 7f5dd19dc792
   - 8447d4027c28
+  - b4d09f5ffc16
   - b8fd62239d7e
   - e7afc79b841e
   tool_panel_section_label: Metagenomic Analysis
@@ -6339,6 +6433,7 @@ tools:
   - 317728cb0f8a
   - 492eb6dcfe5c
   - 543c11bd472a
+  - 71a80b4cb6a2
   - 75a2a80e5ad0
   - b268ffb0e321
   - bd4aaf683c79
@@ -6353,6 +6448,7 @@ tools:
   - 35010c1c2d1b
   - 4bd2b0a9e529
   - 512e102a19ad
+  - 528088c96769
   - 70a98af91147
   - ac98ca3ff0d2
   - adf75bf963f7
@@ -6363,6 +6459,7 @@ tools:
 - name: ampvis2_timeseries
   owner: iuc
   revisions:
+  - 165fd9f21f96
   - 3c16699f39d6
   - 4568a232b84e
   - 4dac39937879
@@ -6377,6 +6474,7 @@ tools:
 - name: ampvis2_venn
   owner: iuc
   revisions:
+  - 10c23043548c
   - 2d06a719ef8c
   - 338f47a9e25c
   - 49bd53fa8f8d
@@ -6397,6 +6495,7 @@ tools:
   owner: iuc
   revisions:
   - 3447eb0ce896
+  - 7490b0257418
   - 805cb4635cc8
   - a9e5d237d7d4
   - ad2f19722a0e
@@ -6688,6 +6787,7 @@ tools:
   - 892a0629e2ed
   - a6c3f4f439f7
   - b18594e1a514
+  - c863d67ab77e
   - f93a61ef06cf
   tool_panel_section_label: Metagenomic Analysis
 - name: dada2_assigntaxonomyaddspecies
@@ -6708,6 +6808,7 @@ tools:
   - 9f306361a58e
   - ce4bfce70e64
   - e0aea8e800d7
+  - e26caf9a3e7e
   tool_panel_section_label: Metagenomic Analysis
 - name: dada2_dada
   owner: iuc
@@ -6726,12 +6827,14 @@ tools:
   - b762f4d54f78
   - ce4aec98949d
   - d16fa2560df4
+  - e510329b16f0
   - f79565b12646
   tool_panel_section_label: Metagenomic Analysis
 - name: dada2_filterandtrim
   owner: iuc
   revisions:
   - 00e0347751b1
+  - 23b2d398b1af
   - 23fc35093b11
   - 34e55239e68b
   - 6be249bfd55b
@@ -6763,6 +6866,7 @@ tools:
   - a14a18a47c36
   - afdfa35a89d9
   - c48d42d65d2b
+  - d1a003b4d2e2
   - dd6572434618
   - fd892c845981
   tool_panel_section_label: Metagenomic Analysis
@@ -6781,6 +6885,7 @@ tools:
   - aab8af79110e
   - ab69311d2da2
   - bfd62e881837
+  - d37ad8920437
   - d49e0de76bf5
   - e96bbb9e24ea
   - ebd632e95aae
@@ -6802,6 +6907,7 @@ tools:
   - 84743da21318
   - a35c40af067f
   - b1e55c248f17
+  - b4a21f7f465e
   - c920e1400f98
   tool_panel_section_label: Metagenomic Analysis
 - name: dada2_plotcomplexity
@@ -6819,6 +6925,7 @@ tools:
   - 806fe614ca46
   - 8daf4564ccda
   - 9c3de011a7f2
+  - a1d29f031894
   - aae21f831e95
   - ab2030f217a9
   - ac72310b038a
@@ -6826,6 +6933,7 @@ tools:
 - name: dada2_plotqualityprofile
   owner: iuc
   revisions:
+  - 1b969ca2ef94
   - 2a90d2fd3336
   - 371afe17d247
   - 4e469b758915
@@ -6852,6 +6960,7 @@ tools:
   - 1bc3657cd694
   - 4efeb75704c8
   - 5b752525bd6f
+  - 6a8ed6e9caa3
   - 6bd7c48ff6ed
   - 7136e9ab70db
   - 7f3b59dee073
@@ -6870,6 +6979,7 @@ tools:
   - 256e7a119a95
   - 390bc2645138
   - 4cc834cce4fb
+  - 635ee6ce366d
   - 7d28da5e9e27
   - 86d6d6cda803
   - 9058d8943303
@@ -6885,6 +6995,7 @@ tools:
   revisions:
   - 00b8932e286e
   - 13ee8845d40b
+  - 19adbeafec7b
   - 40ae76a60028
   - 506ce55ba922
   - 74ec28dbdf17
@@ -7018,6 +7129,7 @@ tools:
   - b4c750fe0fe3
   - b6ecdfac241f
   - c11805a111ea
+  - cd3703117381
   - d3f229458710
   - db58d5898fea
   tool_panel_section_label: Metagenomic Analysis
@@ -7300,11 +7412,13 @@ tools:
   owner: iuc
   revisions:
   - 3b54b419b5cb
+  - 8db865b3c20a
   - 92a7945118a9
   tool_panel_section_label: Metagenomic Analysis
 - name: instrain_profile
   owner: iuc
   revisions:
+  - 336c48d15bdf
   - 4b0418b1f58b
   - 7dc2de2e43fa
   tool_panel_section_label: Metagenomic Analysis
@@ -7400,6 +7514,7 @@ tools:
   revisions:
   - 374b2e9ade86
   - '383036561810'
+  - 38ca9b5089b9
   - 959920e3e800
   - a7c43271312c
   tool_panel_section_label: Metagenomic Analysis
@@ -7637,6 +7752,7 @@ tools:
   - 4fd3b5d8706b
   - 7f5d7b0e9884
   - 80254e412cde
+  - 924810daab61
   - ab1a9a932182
   - c3e2a0805600
   - cd298ff669fd
@@ -7680,6 +7796,7 @@ tools:
   - 1f688befbcdf
   - 2131d7dca455
   - 289b3807e80c
+  - 558456ba633f
   - 56ff60ec416d
   - 6dee4abadccb
   - 740fd2d16a28
@@ -7697,11 +7814,13 @@ tools:
 - name: mg_toolkit_bulk_download
   owner: iuc
   revisions:
+  - 1327b6850648
   - a5eeaeba30d9
   tool_panel_section_label: Metagenomic Analysis
 - name: mg_toolkit_original_metadata
   owner: iuc
   revisions:
+  - 48c250db1edd
   - b613e5dd5e83
   tool_panel_section_label: Metagenomic Analysis
 - name: micro_decon
@@ -7870,6 +7989,7 @@ tools:
   - 3bf55ddcac46
   - 4200c24b6dbf
   - 64eae97f252f
+  - 78a6a4c8e81c
   - ac58b06d1721
   - ca77484b8afb
   - f13bead2278d
@@ -7883,6 +8003,7 @@ tools:
   - 2a8d88a5235b
   - 5592a89d0074
   - 75c19e6b2fbc
+  - 8acbd74a9790
   - 9efd90c80e98
   - c359ab0d2d11
   - f6193afa8e0c
@@ -7890,6 +8011,7 @@ tools:
 - name: mgnify_pipelines_toolkit_mapseq_to_asv_table
   owner: iuc
   revisions:
+  - 2396e73814d3
   - 675e5ffaf2b7
   - 96048deae8ba
   - ae0a4ae66ccb
@@ -7901,6 +8023,7 @@ tools:
 - name: mgnify_pipelines_toolkit_permute_primers
   owner: iuc
   revisions:
+  - 1af026d56f6a
   - 36b83018f194
   - 44951788b7e9
   - 65fbfc763629
@@ -7912,6 +8035,7 @@ tools:
 - name: mgnify_pipelines_toolkit_primer_val_classification
   owner: iuc
   revisions:
+  - 0f42f9e2ab36
   - 2af5f47209e4
   - 4c8362f14226
   - 4f26041a8e5b
@@ -7930,6 +8054,7 @@ tools:
   - 56abee7b6395
   - 63e98b3ac7c4
   - 9cd95e085933
+  - d1fd44811b29
   tool_panel_section_label: Metagenomic Analysis
 - name: plasflow
   owner: iuc
@@ -7945,6 +8070,7 @@ tools:
 - name: polypolish
   owner: iuc
   revisions:
+  - 8d49a11bdedd
   - 8ef74a966b58
   - 915637bd1d1a
   - aaa868913641
@@ -8202,6 +8328,7 @@ tools:
 - name: binette
   owner: iuc
   revisions:
+  - 01ac21118fbe
   - 15dba9749732
   - 1d97ddbc3464
   - 37ab2cfedac4
@@ -8249,11 +8376,13 @@ tools:
   - 189eff700063
   - 1d7284662c8b
   - 2f668a63a256
+  - 796c8418e4c0
   - 9a60794515fa
   tool_panel_section_label: Mothur
 - name: mothur_align_seqs
   owner: iuc
   revisions:
+  - 04ee0787646e
   - 2692b3107533
   - 8189ada233db
   - abf7c15ecfef
@@ -8262,6 +8391,7 @@ tools:
 - name: mothur_amova
   owner: iuc
   revisions:
+  - 59348d18af13
   - 65b7b1a17c1c
   - 8642712a607c
   - c4c87ba32e93
@@ -8272,6 +8402,7 @@ tools:
   revisions:
   - 3218d342b0de
   - 33aaa19ad9c5
+  - 65a0f2d353de
   - c6b9f2b698e6
   - f228c52a3978
   tool_panel_section_label: Mothur
@@ -8281,6 +8412,7 @@ tools:
   - 48dcf36cf446
   - 65000a433c3b
   - 905ff5f3e91d
+  - d01e3491afb3
   - ded9531c6699
   tool_panel_section_label: Mothur
 - name: mothur_chimera_bellerophon
@@ -8288,6 +8420,7 @@ tools:
   revisions:
   - 14a7c1eca23d
   - 5e648769e9be
+  - 9adf04c81a19
   - a71727b287ca
   - c2c9c2078a0f
   tool_panel_section_label: Mothur
@@ -8297,6 +8430,7 @@ tools:
   - 4e3288a885b1
   - 502024707de4
   - 90d8544b677f
+  - c60c8086a5bc
   - e7647c7c1f5e
   tool_panel_section_label: Mothur
 - name: mothur_chimera_check
@@ -8305,12 +8439,14 @@ tools:
   - 6dc41d5015cf
   - 74dfe7be1563
   - a1a24fae6f39
+  - b87a8635e70d
   - c157755d4ae8
   tool_panel_section_label: Mothur
 - name: mothur_chimera_perseus
   owner: iuc
   revisions:
   - 54bc4863eb3d
+  - 7c829f0cd2c7
   - a23027673aba
   - b65c54d7bb27
   - c51009ef2f8c
@@ -8322,12 +8458,14 @@ tools:
   - 81b310c04627
   - 90fc3380e690
   - ab87505e9174
+  - ff3ddbd10c7c
   tool_panel_section_label: Mothur
 - name: mothur_chimera_slayer
   owner: iuc
   revisions:
   - 0bb383f458fb
   - 0cc35c0a3d05
+  - 142b6c078e09
   - 1cce71e7e7ef
   - f80fe5f8b89a
   tool_panel_section_label: Mothur
@@ -8336,6 +8474,7 @@ tools:
   revisions:
   - 3a82c62f990b
   - 94ec0c5a826f
+  - cbc2d5feebee
   - d9fe0fecb696
   - fbbff4d62dda
   tool_panel_section_label: Mothur
@@ -8344,12 +8483,14 @@ tools:
   revisions:
   - 010084253749
   - 35a4e758bbed
+  - b620d37a00f2
   - cd7f70b578b5
   - e7a88b8551ff
   tool_panel_section_label: Mothur
 - name: mothur_classify_otu
   owner: iuc
   revisions:
+  - 53cc7f5a8989
   - 8dc2cc9d04e6
   - e664787de3ab
   - eda9c56c3a72
@@ -8365,6 +8506,7 @@ tools:
   revisions:
   - 09bf9e496c64
   - 2cfaf50b15a0
+  - 7aa4cfb71009
   - aad61b820ebf
   - cc9c7b550c29
   tool_panel_section_label: Mothur
@@ -8372,6 +8514,7 @@ tools:
   owner: iuc
   revisions:
   - 34e56c313ae2
+  - 576d044cbbc0
   - 5d8809423177
   - 774dc5462287
   - '813305556713'
@@ -8382,6 +8525,7 @@ tools:
   - 2ad36df9ed1e
   - 5ba0fb23e4fb
   - 5c368b76eff7
+  - 75546bbc441b
   - ad924a6328cc
   tool_panel_section_label: Mothur
 - name: mothur_cluster
@@ -8391,6 +8535,7 @@ tools:
   - 2834e2dd0d61
   - 6366f4483b35
   - bb1cd1dfd562
+  - c5a17a10bb99
   tool_panel_section_label: Mothur
 - name: mothur_cluster_classic
   owner: iuc
@@ -8399,6 +8544,7 @@ tools:
   - 6b761a8000bc
   - 6e6b8dd3b770
   - 983ff3800d7f
+  - b2f4e5d28381
   tool_panel_section_label: Mothur
 - name: mothur_cluster_fragments
   owner: iuc
@@ -8407,11 +8553,13 @@ tools:
   - 7b96c990a457
   - 8b264016325d
   - 978cdd9b48d3
+  - a5a84532ea1d
   tool_panel_section_label: Mothur
 - name: mothur_cluster_split
   owner: iuc
   revisions:
   - 19f45bdbffd9
+  - 804f10bca5c8
   - 80b92ad2b149
   - a29ac7993cb0
   - bd4efcfd7076
@@ -8422,6 +8570,7 @@ tools:
   - 123dc8712821
   - 21a043c3ae00
   - 63a2908bbf88
+  - ac7c6a890469
   - fd3fedbebdab
   tool_panel_section_label: Mothur
 - name: mothur_collect_single
@@ -8429,6 +8578,7 @@ tools:
   revisions:
   - 8287d210adb7
   - a52aa1bdc760
+  - a9eb55ac5f24
   - d15166271d1d
   - f9b8cabd4365
   tool_panel_section_label: Mothur
@@ -8439,12 +8589,14 @@ tools:
   - 40e152748a39
   - 6450908b3197
   - 6f281dc9d01c
+  - 6f8eb4fcb609
   tool_panel_section_label: Mothur
 - name: mothur_cooccurrence
   owner: iuc
   revisions:
   - 353091f7b470
   - 3baa35ecb030
+  - 438911a1b318
   - 5deffe52a606
   - f83d1ed69978
   tool_panel_section_label: Mothur
@@ -8453,6 +8605,7 @@ tools:
   revisions:
   - 3af6f339d4bc
   - 456cf87a12a6
+  - 46a3c9bb1409
   - b030bd08117b
   - c02dedb66a7c
   tool_panel_section_label: Mothur
@@ -8463,12 +8616,14 @@ tools:
   - 9b649b18712a
   - cd082173c04b
   - dc3826bfc1ed
+  - e771a9a57a04
   tool_panel_section_label: Mothur
 - name: mothur_count_seqs
   owner: iuc
   revisions:
   - 1335e4e9ff91
   - 4957c9b9f876
+  - 988dd8a6a643
   - ecbd9ed733e6
   - ffee46220ddd
   tool_panel_section_label: Mothur
@@ -8477,6 +8632,7 @@ tools:
   revisions:
   - 16f6d606521a
   - 57fba40a8d96
+  - 90e634f65152
   - cbf706e5310d
   - f77103eb118a
   tool_panel_section_label: Mothur
@@ -8484,6 +8640,7 @@ tools:
   owner: iuc
   revisions:
   - 0859eb4837ad
+  - 1672f6be9795
   - 466fced21ffa
   - 6f08af23888a
   - bd09ab148632
@@ -8494,11 +8651,13 @@ tools:
   - 0e93234ba7ab
   - 127484a400e7
   - 3767f899f13c
+  - 991715c1a699
   - 99ffa02bb986
   tool_panel_section_label: Mothur
 - name: mothur_deunique_tree
   owner: iuc
   revisions:
+  - 127cc6c43076
   - 283af2e6130c
   - 44d01ad18366
   - c2a146c273dc
@@ -8507,6 +8666,7 @@ tools:
 - name: mothur_dist_seqs
   owner: iuc
   revisions:
+  - 35a6e3d8d160
   - 41967559f399
   - 4d76fba83f24
   - a3d3c00822d0
@@ -8517,6 +8677,7 @@ tools:
   revisions:
   - 2bd65799fcd0
   - 418100660ba3
+  - a7e61a8712b4
   - bba3c4af4982
   - e715c133e080
   tool_panel_section_label: Mothur
@@ -8527,11 +8688,13 @@ tools:
   - 2fadbc82adb0
   - 7332408e1f37
   - 86c261fdae9a
+  - f1e96e33b7d4
   tool_panel_section_label: Mothur
 - name: mothur_filter_seqs
   owner: iuc
   revisions:
   - 3524ca06478e
+  - 439f60fb9933
   - 5c5105ec5cc9
   - 784a0dd17c29
   - bf20a30c263a
@@ -8540,6 +8703,7 @@ tools:
   owner: iuc
   revisions:
   - 6cca4d09073c
+  - 965da88daa6f
   - 9d25a07fdffc
   - c8c3b2271c87
   - ec8dbacd1ec0
@@ -8551,10 +8715,12 @@ tools:
   - 89b0a8fa7bcf
   - bf4f1cbf19ea
   - d7f03792fa5f
+  - edee6bfedc7d
   tool_panel_section_label: Mothur
 - name: mothur_get_coremicrobiome
   owner: iuc
   revisions:
+  - 0984b8625819
   - 8896c9e5e55d
   - c0b8bcf733cf
   - da05ce41f8f0
@@ -8567,6 +8733,7 @@ tools:
   - 12627690fed0
   - 749e94120241
   - 824e0ea59980
+  - de44c903a87d
   tool_panel_section_label: Mothur
 - name: mothur_get_group
   owner: iuc
@@ -8574,6 +8741,7 @@ tools:
   - 2fee7354bc1f
   - 57b51d6db607
   - d26de4fffac5
+  - e35cf9bfc8dd
   - fa0ca67d1aeb
   tool_panel_section_label: Mothur
 - name: mothur_get_groups
@@ -8583,6 +8751,7 @@ tools:
   - 1ce4fb8667ea
   - 24afaa6eef0b
   - c9456be54f8b
+  - ccf561067548
   tool_panel_section_label: Mothur
 - name: mothur_get_label
   owner: iuc
@@ -8590,6 +8759,7 @@ tools:
   - 188cd6885748
   - 54271e7d56b2
   - 7f479eedd900
+  - 9199f35aa534
   - d8409b4a2aec
   tool_panel_section_label: Mothur
 - name: mothur_get_lineage
@@ -8599,10 +8769,12 @@ tools:
   - 1ce8405b330d
   - 6fbd83d3a29f
   - 88e62e651e52
+  - cacd23a728c8
   tool_panel_section_label: Mothur
 - name: mothur_get_mimarkspackage
   owner: iuc
   revisions:
+  - 0083e9dce0eb
   - 045e955794a0
   - 2d19319f528a
   - 9e4fbbde706d
@@ -8611,6 +8783,7 @@ tools:
 - name: mothur_get_otulabels
   owner: iuc
   revisions:
+  - 4ae1a030a86d
   - 56b4c4b3ce7c
   - 5bd7db28a790
   - e9aadc113784
@@ -8623,6 +8796,7 @@ tools:
   - 7336ec17a0c1
   - 85f75125d861
   - afc85bfc0542
+  - bb5c69415b59
   tool_panel_section_label: Mothur
 - name: mothur_get_oturep
   owner: iuc
@@ -8631,11 +8805,13 @@ tools:
   - 271a7159ef62
   - 305ce07a4b16
   - 92e175ba0032
+  - e2e18ab5193e
   tool_panel_section_label: Mothur
 - name: mothur_get_otus
   owner: iuc
   revisions:
   - 02a60af9ef9e
+  - 035be7906753
   - 3f68e8e700c9
   - 404ccaa1a0e8
   - 6305eafe6c50
@@ -8645,6 +8821,7 @@ tools:
   revisions:
   - 08ff35f33936
   - 4a52424269e1
+  - 659c31b47060
   - 942c84020bd3
   - abe4ffadab83
   tool_panel_section_label: Mothur
@@ -8652,6 +8829,7 @@ tools:
   owner: iuc
   revisions:
   - 1593a3542944
+  - 47502b14e7b7
   - 4e1a0651027a
   - aa0336c1b059
   - e034a3d4b6c7
@@ -8660,6 +8838,7 @@ tools:
   owner: iuc
   revisions:
   - 05f962d112ec
+  - 0c487ac45b23
   - 73eb41b03dfd
   - 83f90884fc60
   - c550ce2ebe1f
@@ -8667,6 +8846,7 @@ tools:
 - name: mothur_get_seqs
   owner: iuc
   revisions:
+  - 59b850a088af
   - 9cefa4fac685
   - c8b640a7aea1
   - e6a4d4b680cd
@@ -8676,6 +8856,7 @@ tools:
   owner: iuc
   revisions:
   - 6c061c639281
+  - 7ba25d8c5aca
   - a441bf009014
   - a7bdcce99f75
   - ea2e9c5e62b9
@@ -8688,6 +8869,7 @@ tools:
 - name: mothur_heatmap_bin
   owner: iuc
   revisions:
+  - 29c31fe039f5
   - 35a719cd08da
   - 7b6f0d67b542
   - b08d51984da6
@@ -8698,12 +8880,14 @@ tools:
   revisions:
   - 1885179311b2
   - 18fc8b11102c
+  - 3b3535c8860c
   - 7f5707dd6073
   - 9ff88b44c013
   tool_panel_section_label: Mothur
 - name: mothur_homova
   owner: iuc
   revisions:
+  - 56466d789ff4
   - 8ebe74ce080b
   - bcdd0b589263
   - d4c1caf95426
@@ -8714,6 +8898,7 @@ tools:
   revisions:
   - 04e3ea636871
   - 5d1f9418ff72
+  - 6130156bb8a5
   - d32338334244
   - f3e6f88445fb
   tool_panel_section_label: Mothur
@@ -8722,6 +8907,7 @@ tools:
   revisions:
   - 506625098e20
   - 533d26c10568
+  - 6e5fe3ccc585
   - 71c16e2cf517
   - d952b95bafe9
   tool_panel_section_label: Mothur
@@ -8730,12 +8916,14 @@ tools:
   revisions:
   - 1e4687170395
   - 26f3f283be0c
+  - 4b29258db98b
   - 6050c5fade6a
   - a1da64130a9a
   tool_panel_section_label: Mothur
 - name: mothur_list_otulabels
   owner: iuc
   revisions:
+  - 523de3cdec7e
   - 6e895dd848e8
   - 8c46f6755aa5
   - bb8a0eec1872
@@ -8746,6 +8934,7 @@ tools:
   revisions:
   - 37a896516dc3
   - 4acc725d144c
+  - 4f2f45acb7da
   - 7cb3375f204c
   - dd84878a5f99
   tool_panel_section_label: Mothur
@@ -8755,11 +8944,13 @@ tools:
   - 0b5397a74165
   - 25be6c485779
   - 5dc4d49a238a
+  - 867f9287524e
   - f893ff0db419
   tool_panel_section_label: Mothur
 - name: mothur_make_contigs
   owner: iuc
   revisions:
+  - 119d48343c71
   - 1f54202ac516
   - 3dab7d200c10
   - 7238968f58f7
@@ -8771,12 +8962,14 @@ tools:
   revisions:
   - 22e5a53596b6
   - 51fecdb026e5
+  - 52508e4d5495
   - 7a6b209a7bd7
   - c3d00de6ac30
   tool_panel_section_label: Mothur
 - name: mothur_make_fastq
   owner: iuc
   revisions:
+  - 0de0656e4960
   - 116b264475aa
   - 4287ded138de
   - 6cb02dbf2884
@@ -8785,6 +8978,7 @@ tools:
 - name: mothur_make_group
   owner: iuc
   revisions:
+  - 33db2589db15
   - 37af7f0540e5
   - 622a080b1204
   - 8c964d119da8
@@ -8797,12 +8991,14 @@ tools:
   - 3ace2efc4f9f
   - 470c067fc0a0
   - '564053784736'
+  - fe5bc990f46a
   tool_panel_section_label: Mothur
 - name: mothur_make_lookup
   owner: iuc
   revisions:
   - 2eb31c7503c6
   - 9a074f55579e
+  - c76239821908
   - d37e471d5601
   - f338c64b09c1
   tool_panel_section_label: Mothur
@@ -8812,12 +9008,14 @@ tools:
   - 3a88d85a3601
   - 6198a97688b9
   - 83dabeeadb55
+  - c843ae82c304
   - d0967ae326be
   tool_panel_section_label: Mothur
 - name: mothur_make_sra
   owner: iuc
   revisions:
   - 88fa82b36a72
+  - 8f1ff98e3ce8
   - af308fb84f7c
   - d0b4a3f3e57a
   - d21f004a8e1d
@@ -8827,12 +9025,14 @@ tools:
   revisions:
   - 228f08a29eec
   - 3645d8ef8061
+  - 9047997faa39
   - d1a9a6260101
   - f6befaf69818
   tool_panel_section_label: Mothur
 - name: mothur_merge_files
   owner: iuc
   revisions:
+  - 3580cdd96a39
   - 50bb0fff369e
   - a70b25374a23
   - bc20680d28d5
@@ -8844,12 +9044,14 @@ tools:
   - 2624af4d11ac
   - 42f374f5cebb
   - 6f0a8d5b8036
+  - b449e065f572
   - e7aa450e9d86
   tool_panel_section_label: Mothur
 - name: mothur_merge_sfffiles
   owner: iuc
   revisions:
   - 390434b8edc7
+  - 6927162be300
   - 782d1daf6de1
   - b562d71b9508
   - e7d03df2fc00
@@ -8857,6 +9059,7 @@ tools:
 - name: mothur_merge_taxsummary
   owner: iuc
   revisions:
+  - 1dac2f923ca7
   - 4179d7e70ec9
   - 733bfc5872b1
   - 850d7a1bccc3
@@ -8867,6 +9070,7 @@ tools:
   revisions:
   - 2c6b550bcabb
   - '526310931966'
+  - 54750300280a
   - 6a10671aae76
   - feb408da0143
   tool_panel_section_label: Mothur
@@ -8874,6 +9078,7 @@ tools:
   owner: iuc
   revisions:
   - 1dbd31c7a031
+  - 25f42ba9aa68
   - 5fcb71f4df43
   - 8641d9fb8c83
   - 9e6590ddc54e
@@ -8884,11 +9089,13 @@ tools:
   - 0012194b4d87
   - 35a66c1fae5e
   - 5b3e10ccf581
+  - 6bd6b4347d21
   - d47bdfd375d3
   tool_panel_section_label: Mothur
 - name: mothur_normalize_shared
   owner: iuc
   revisions:
+  - 10178bdd6d28
   - 202b57ce62e6
   - 5e94c135ef00
   - 7f003a097b79
@@ -8900,6 +9107,7 @@ tools:
   - 435b52e38889
   - 5b3403f6bb15
   - 7cfe3ddd183a
+  - c61375c014b9
   - dabea3f6fe8d
   tool_panel_section_label: Mothur
 - name: mothur_otu_hierarchy
@@ -8908,12 +9116,14 @@ tools:
   - 2e82b56377d8
   - 844b22e17a4a
   - 87f9cf90550f
+  - a20cda8859c9
   - b3bdf9bc9932
   tool_panel_section_label: Mothur
 - name: mothur_pairwise_seqs
   owner: iuc
   revisions:
   - 20a83f7953cf
+  - 5f7b2192d563
   - 6c89b4e891d1
   - 7addb1047636
   - 8f31cb68e5bf
@@ -8927,6 +9137,7 @@ tools:
 - name: mothur_parsimony
   owner: iuc
   revisions:
+  - 1bba0b5a6f1e
   - 2dcf0519524c
   - c7a4a69fcc4a
   - f8a03af78066
@@ -8938,11 +9149,13 @@ tools:
   - 278da14bd79a
   - 603163b87d66
   - 66cbe438292b
+  - 7b53214626db
   - b931ab1fb5da
   tool_panel_section_label: Mothur
 - name: mothur_pcoa
   owner: iuc
   revisions:
+  - 0c36455aa8dc
   - 40b0d8eb3725
   - 5936db9dc6ac
   - 8a69122b082f
@@ -8951,6 +9164,7 @@ tools:
 - name: mothur_pcr_seqs
   owner: iuc
   revisions:
+  - 2753b0cf67e7
   - 644d8a3af62d
   - a7163d0aa1e9
   - b1a4076ff7a7
@@ -8959,6 +9173,7 @@ tools:
 - name: mothur_phylo_diversity
   owner: iuc
   revisions:
+  - 3588d48405bd
   - 5a9bf07c250c
   - a5c241267a5f
   - bdb08b0ab68e
@@ -8968,6 +9183,7 @@ tools:
   owner: iuc
   revisions:
   - 5c8d92576289
+  - 633e1673aa4a
   - e18d25fb125e
   - e6ecdb693d0c
   - f9c8180cd0f2
@@ -8978,6 +9194,7 @@ tools:
   - 19100918339b
   - 58d0fe3cc0f2
   - 6532c3424bfe
+  - 6f8f53f7cb7b
   - 871b0a2ad0ce
   tool_panel_section_label: Mothur
 - name: mothur_primer_design
@@ -8985,12 +9202,14 @@ tools:
   revisions:
   - 7c3df0f11815
   - b0de4a37543e
+  - d01d0f1bbbe9
   - e8d5596c1d98
   - f16df8cfa293
   tool_panel_section_label: Mothur
 - name: mothur_rarefaction_shared
   owner: iuc
   revisions:
+  - 16b38babd12f
   - 569c9e869506
   - 64c70653e86d
   - 8b0f7aa8ce6f
@@ -9000,6 +9219,7 @@ tools:
   owner: iuc
   revisions:
   - 250d5a88b083
+  - 26dff07f95ce
   - 47264675a4ea
   - 62bf570a8a7d
   - d0b95f5fd9f2
@@ -9008,6 +9228,7 @@ tools:
   owner: iuc
   revisions:
   - 0ec8be51451b
+  - 4a871819689b
   - 56ad298415d8
   - 9b515ec014e4
   - bcaaa904eb1b
@@ -9017,6 +9238,7 @@ tools:
   revisions:
   - 3dc47bef544b
   - 498dc0671d9e
+  - 7e119e16cb77
   - 883531ab9dbc
   - bbef0f523231
   tool_panel_section_label: Mothur
@@ -9027,6 +9249,7 @@ tools:
   - 35665dcf7f18
   - 947faa8b3205
   - c39ef42178ca
+  - e6290eeb5ce2
   tool_panel_section_label: Mothur
 - name: mothur_remove_otulabels
   owner: iuc
@@ -9035,10 +9258,12 @@ tools:
   - 0e1bd07a59cd
   - 9728917cf11f
   - c378fb3fda31
+  - c7063eda9394
   tool_panel_section_label: Mothur
 - name: mothur_remove_otus
   owner: iuc
   revisions:
+  - 1153fd88c575
   - 2a833eb1005c
   - 54a802d68a78
   - 7145410fc13c
@@ -9051,11 +9276,13 @@ tools:
   - 526e9d5c41cb
   - c90c4b4a0fae
   - c97deff78ca1
+  - fa64419e15e7
   tool_panel_section_label: Mothur
 - name: mothur_remove_seqs
   owner: iuc
   revisions:
   - 008f62670efc
+  - 94b068f7352c
   - d38f2ac5db71
   - ddb260638d53
   - e3feb91a78a9
@@ -9067,6 +9294,7 @@ tools:
   - 72cf8b8d5d59
   - 7378ce8fb5c1
   - c7cde36b331a
+  - e9a75d725795
   tool_panel_section_label: Mothur
 - name: mothur_screen_seqs
   owner: iuc
@@ -9074,6 +9302,7 @@ tools:
   - 26f2e9e96c94
   - 459504eae473
   - 63b74bfc8052
+  - 6dd3eeadd07d
   - 8743aecd26a9
   - f4d7d5755f01
   tool_panel_section_label: Mothur
@@ -9083,6 +9312,7 @@ tools:
   - 03dd3c928d65
   - 1979ff89fbde
   - 4b99b6283c96
+  - 5de9855eed8b
   - 6ab88432ad56
   tool_panel_section_label: Mothur
 - name: mothur_seq_error
@@ -9091,6 +9321,7 @@ tools:
   - 21fc096a9f5d
   - 29fa3670faa5
   - 5a7674ac2c59
+  - bb4e80264355
   - e4335dd9ed2c
   tool_panel_section_label: Mothur
 - name: mothur_sffinfo
@@ -9099,6 +9330,7 @@ tools:
   - 3e3c5bc40175
   - 51d7c2486a68
   - 5d52096c0a9c
+  - a1cfc8abc234
   - ed1fe1439767
   tool_panel_section_label: Mothur
 - name: mothur_shhh_flows
@@ -9108,11 +9340,13 @@ tools:
   - aebe4d85e503
   - af840f3c860e
   - bc6ba6638443
+  - cfa79ffbed36
   tool_panel_section_label: Mothur
 - name: mothur_shhh_seqs
   owner: iuc
   revisions:
   - 02bc40f239a6
+  - 55638d820634
   - 60d8636adf3e
   - c7e60f5aadcb
   - fb4d4855336a
@@ -9124,10 +9358,12 @@ tools:
   - 23bb65e49b39
   - 437838af4988
   - 8c59ddea2045
+  - e38553851fcf
   tool_panel_section_label: Mothur
 - name: mothur_split_abund
   owner: iuc
   revisions:
+  - 5ff52a3c8355
   - 89ea0c05c058
   - b2cea242e60e
   - ede016062913
@@ -9138,6 +9374,7 @@ tools:
   revisions:
   - 12f7ad56aec5
   - 46c2bf314c29
+  - 7e27cf4fa457
   - addf3c859349
   - ccdcfd746250
   tool_panel_section_label: Mothur
@@ -9145,6 +9382,7 @@ tools:
   owner: iuc
   revisions:
   - 67cb43432196
+  - dfd9c0f08c48
   - e866e31f6da3
   - ec79f67a1d67
   - fbf595958c38
@@ -9156,12 +9394,14 @@ tools:
   - 3ab03ca61870
   - 7afd2d352e05
   - 7c41969ad778
+  - cd1217df1941
   tool_panel_section_label: Mothur
 - name: mothur_summary_seqs
   owner: iuc
   revisions:
   - 22633ec6a7ef
   - 600c14c6dcc5
+  - 87bde8e578fe
   - e4a4cb8b6bbf
   - f64299c9c656
   tool_panel_section_label: Mothur
@@ -9170,6 +9410,7 @@ tools:
   revisions:
   - 50751118a506
   - 7b5a34bcd323
+  - 82a88fa71aff
   - 8e74259d96c3
   - d9ae7becbcb7
   tool_panel_section_label: Mothur
@@ -9179,12 +9420,14 @@ tools:
   - 2344ed181ae6
   - 3600fa8985ed
   - 72be09dfd803
+  - 76febd1bac96
   - c851e8d0c219
   - f65dab794627
   tool_panel_section_label: Mothur
 - name: mothur_summary_tax
   owner: iuc
   revisions:
+  - 52e28d1e8375
   - 807ebe300c84
   - 9a18165bbb0f
   - a53e657d1a2d
@@ -9196,12 +9439,14 @@ tools:
   - 06c8f1be0f31
   - 2495e9273f92
   - 8bca555fbcaf
+  - b0c939ffedb0
   - c50b83c1ec35
   tool_panel_section_label: Mothur
 - name: mothur_trim_flows
   owner: iuc
   revisions:
   - 1fead600dbd4
+  - 5733bf19997f
   - c1f072f0c1d8
   - c768932a241a
   - d40f783c5d65
@@ -9209,6 +9454,7 @@ tools:
 - name: mothur_trim_seqs
   owner: iuc
   revisions:
+  - 2fa2a809906d
   - 6a1ad611fe9d
   - 7d836ef9004c
   - bf67e22a405f
@@ -9217,6 +9463,7 @@ tools:
 - name: mothur_unifrac_unweighted
   owner: iuc
   revisions:
+  - 08a83226bdc4
   - 2933ee6251d8
   - 5265ace6d36c
   - 6c69462bfd5a
@@ -9225,6 +9472,7 @@ tools:
 - name: mothur_unifrac_weighted
   owner: iuc
   revisions:
+  - 5e6c07e8474e
   - 67bcc7f94112
   - 727ccadbbe7f
   - 88c441e56578
@@ -9235,6 +9483,7 @@ tools:
   revisions:
   - 1f72d9a3d09f
   - 347045785d89
+  - 7d7060b5f4ec
   - 7f8559eb375c
   - a033f325ad8d
   tool_panel_section_label: Mothur
@@ -9242,6 +9491,7 @@ tools:
   owner: iuc
   revisions:
   - 4db54b1c1d83
+  - 711a7ecb3bc3
   - 79c379afb2ec
   - c60f511110e7
   - cc4a296dd5d0
@@ -9358,27 +9608,32 @@ tools:
   revisions:
   - 1fc70d986ef5
   - 85319195d835
+  - eefc78e8d6f5
   tool_panel_section_label: Multiple Alignments
 - name: hal_hal2maf
   owner: iuc
   revisions:
   - 1748974c4c60
+  - 323695e010a1
   - 535c9ca26940
   tool_panel_section_label: Multiple Alignments
 - name: hal_hal2paf
   owner: iuc
   revisions:
+  - 9f780365a96c
   - ce347602361e
   - db124cf6b0d7
   tool_panel_section_label: Multiple Alignments
 - name: hal_hal2vg
   owner: iuc
   revisions:
+  - 0302f6d3b48e
   - 9cf5a6009328
   tool_panel_section_label: Multiple Alignments
 - name: hal_haladdtobranch
   owner: iuc
   revisions:
+  - 5ac33232826f
   - e09d7788a27b
   - fb30a33c372a
   tool_panel_section_label: Multiple Alignments
@@ -9386,41 +9641,48 @@ tools:
   owner: iuc
   revisions:
   - 468ad17ab49f
+  - 582f1abbd811
   - c673d68da17b
   tool_panel_section_label: Multiple Alignments
 - name: hal_halalignmentdepth
   owner: iuc
   revisions:
   - 33029dc6e850
+  - 82103200a4f5
   - 9548dd25c90f
   tool_panel_section_label: Multiple Alignments
 - name: hal_halbranchmutations
   owner: iuc
   revisions:
   - 016d6b7c20f8
+  - 25f980dc68c1
   - 26f223a4aa92
   tool_panel_section_label: Multiple Alignments
 - name: hal_halcoverage
   owner: iuc
   revisions:
   - 0f5bcf7e18a7
+  - 3888160c9d85
   - 6ee278f53917
   tool_panel_section_label: Multiple Alignments
 - name: hal_halextract
   owner: iuc
   revisions:
   - 63fc5c132982
+  - cbbd37e2b9a7
   - e92632d42ab1
   tool_panel_section_label: Multiple Alignments
 - name: hal_halindels
   owner: iuc
   revisions:
+  - 06318e90d270
   - 3aa52dad5b61
   - ad56179d62fd
   tool_panel_section_label: Multiple Alignments
 - name: hal_halliftover
   owner: iuc
   revisions:
+  - 453e5ac41f6a
   - 8c05dca7ba8a
   - e47c8b7f8afd
   tool_panel_section_label: Multiple Alignments
@@ -9429,10 +9691,12 @@ tools:
   revisions:
   - 039a3ab5c642
   - 5c2364ea1e0a
+  - 81a01cdcf210
   tool_panel_section_label: Multiple Alignments
 - name: hal_halmaskextract
   owner: iuc
   revisions:
+  - 57d46fe10c4b
   - aa2bbf3b1093
   - c0ce8338c920
   tool_panel_section_label: Multiple Alignments
@@ -9440,11 +9704,13 @@ tools:
   owner: iuc
   revisions:
   - 3abff47d131b
+  - 3f43e8215df8
   - 95f0cb8ccfe1
   tool_panel_section_label: Multiple Alignments
 - name: hal_halremovegenome
   owner: iuc
   revisions:
+  - 75eb811b5012
   - b1c9a12e9c5e
   - e1741d24715b
   tool_panel_section_label: Multiple Alignments
@@ -9452,11 +9718,13 @@ tools:
   owner: iuc
   revisions:
   - 2d35c5c87668
+  - 4d9e5cfee558
   - fa802bbf2802
   tool_panel_section_label: Multiple Alignments
 - name: hal_halrenamegenomes
   owner: iuc
   revisions:
+  - 7b7927d51a42
   - 7fdc9423db35
   - cb03a3a5ba3e
   tool_panel_section_label: Multiple Alignments
@@ -9464,12 +9732,14 @@ tools:
   owner: iuc
   revisions:
   - 1ffb6907ac5b
+  - e4e9d6e52d75
   - f66b4147999f
   tool_panel_section_label: Multiple Alignments
 - name: hal_halreplacegenome
   owner: iuc
   revisions:
   - 34ee9f646ad2
+  - 6d8928b09d84
   - d8e31679bd42
   tool_panel_section_label: Multiple Alignments
 - name: hal_halsnps
@@ -9477,10 +9747,12 @@ tools:
   revisions:
   - 50336dc82da7
   - 9c83aa0e3e6a
+  - c4ab6a80e352
   tool_panel_section_label: Multiple Alignments
 - name: hal_halstats
   owner: iuc
   revisions:
+  - 3253ddd1e353
   - a1e5aa563448
   - a9eb29f924e1
   tool_panel_section_label: Multiple Alignments
@@ -9488,6 +9760,7 @@ tools:
   owner: iuc
   revisions:
   - 41ed8e97e3e0
+  - a002ef4d6689
   - cbe600ed01f7
   tool_panel_section_label: Multiple Alignments
 - name: hal_halsynteny
@@ -9495,29 +9768,34 @@ tools:
   revisions:
   - 382999d193bd
   - 6a87499beea6
+  - b99cbe1a7d3c
   tool_panel_section_label: Multiple Alignments
 - name: hal_halupdatebranchlengths
   owner: iuc
   revisions:
   - acb100bdf203
   - e6b1ec7c7e10
+  - f59637e2b22a
   tool_panel_section_label: Multiple Alignments
 - name: hal_halvalidate
   owner: iuc
   revisions:
   - 0228d26fb499
   - 239d1770c79f
+  - c9572c9bedbf
   tool_panel_section_label: Multiple Alignments
 - name: hal_halwiggleliftover
   owner: iuc
   revisions:
   - 239eb3c34efd
+  - 652ddaa705fe
   - 9a0c65d6cfe2
   tool_panel_section_label: Multiple Alignments
 - name: hal_maf2hal
   owner: iuc
   revisions:
   - 8af265f90d58
+  - 8bb240b9cb90
   - d91c18c88d74
   tool_panel_section_label: Multiple Alignments
 - name: kc_align
@@ -9657,27 +9935,32 @@ tools:
   revisions:
   - 1fc70d986ef5
   - 85319195d835
+  - eefc78e8d6f5
   tool_panel_section_label: Multiple Alignments
 - name: hal_hal2maf
   owner: iuc
   revisions:
   - 1748974c4c60
+  - 323695e010a1
   - 535c9ca26940
   tool_panel_section_label: Multiple Alignments
 - name: hal_hal2paf
   owner: iuc
   revisions:
+  - 9f780365a96c
   - ce347602361e
   - db124cf6b0d7
   tool_panel_section_label: Multiple Alignments
 - name: hal_hal2vg
   owner: iuc
   revisions:
+  - 0302f6d3b48e
   - 9cf5a6009328
   tool_panel_section_label: Multiple Alignments
 - name: hal_haladdtobranch
   owner: iuc
   revisions:
+  - 5ac33232826f
   - e09d7788a27b
   - fb30a33c372a
   tool_panel_section_label: Multiple Alignments
@@ -9685,41 +9968,48 @@ tools:
   owner: iuc
   revisions:
   - 468ad17ab49f
+  - 582f1abbd811
   - c673d68da17b
   tool_panel_section_label: Multiple Alignments
 - name: hal_halalignmentdepth
   owner: iuc
   revisions:
   - 33029dc6e850
+  - 82103200a4f5
   - 9548dd25c90f
   tool_panel_section_label: Multiple Alignments
 - name: hal_halbranchmutations
   owner: iuc
   revisions:
   - 016d6b7c20f8
+  - 25f980dc68c1
   - 26f223a4aa92
   tool_panel_section_label: Multiple Alignments
 - name: hal_halcoverage
   owner: iuc
   revisions:
   - 0f5bcf7e18a7
+  - 3888160c9d85
   - 6ee278f53917
   tool_panel_section_label: Multiple Alignments
 - name: hal_halextract
   owner: iuc
   revisions:
   - 63fc5c132982
+  - cbbd37e2b9a7
   - e92632d42ab1
   tool_panel_section_label: Multiple Alignments
 - name: hal_halindels
   owner: iuc
   revisions:
+  - 06318e90d270
   - 3aa52dad5b61
   - ad56179d62fd
   tool_panel_section_label: Multiple Alignments
 - name: hal_halliftover
   owner: iuc
   revisions:
+  - 453e5ac41f6a
   - 8c05dca7ba8a
   - e47c8b7f8afd
   tool_panel_section_label: Multiple Alignments
@@ -9728,10 +10018,12 @@ tools:
   revisions:
   - 039a3ab5c642
   - 5c2364ea1e0a
+  - 81a01cdcf210
   tool_panel_section_label: Multiple Alignments
 - name: hal_halmaskextract
   owner: iuc
   revisions:
+  - 57d46fe10c4b
   - aa2bbf3b1093
   - c0ce8338c920
   tool_panel_section_label: Multiple Alignments
@@ -9739,11 +10031,13 @@ tools:
   owner: iuc
   revisions:
   - 3abff47d131b
+  - 3f43e8215df8
   - 95f0cb8ccfe1
   tool_panel_section_label: Multiple Alignments
 - name: hal_halremovegenome
   owner: iuc
   revisions:
+  - 75eb811b5012
   - b1c9a12e9c5e
   - e1741d24715b
   tool_panel_section_label: Multiple Alignments
@@ -9751,11 +10045,13 @@ tools:
   owner: iuc
   revisions:
   - 2d35c5c87668
+  - 4d9e5cfee558
   - fa802bbf2802
   tool_panel_section_label: Multiple Alignments
 - name: hal_halrenamegenomes
   owner: iuc
   revisions:
+  - 7b7927d51a42
   - 7fdc9423db35
   - cb03a3a5ba3e
   tool_panel_section_label: Multiple Alignments
@@ -9763,12 +10059,14 @@ tools:
   owner: iuc
   revisions:
   - 1ffb6907ac5b
+  - e4e9d6e52d75
   - f66b4147999f
   tool_panel_section_label: Multiple Alignments
 - name: hal_halreplacegenome
   owner: iuc
   revisions:
   - 34ee9f646ad2
+  - 6d8928b09d84
   - d8e31679bd42
   tool_panel_section_label: Multiple Alignments
 - name: hal_halsnps
@@ -9776,10 +10074,12 @@ tools:
   revisions:
   - 50336dc82da7
   - 9c83aa0e3e6a
+  - c4ab6a80e352
   tool_panel_section_label: Multiple Alignments
 - name: hal_halstats
   owner: iuc
   revisions:
+  - 3253ddd1e353
   - a1e5aa563448
   - a9eb29f924e1
   tool_panel_section_label: Multiple Alignments
@@ -9787,6 +10087,7 @@ tools:
   owner: iuc
   revisions:
   - 41ed8e97e3e0
+  - a002ef4d6689
   - cbe600ed01f7
   tool_panel_section_label: Multiple Alignments
 - name: hal_halsynteny
@@ -9794,29 +10095,34 @@ tools:
   revisions:
   - 382999d193bd
   - 6a87499beea6
+  - b99cbe1a7d3c
   tool_panel_section_label: Multiple Alignments
 - name: hal_halupdatebranchlengths
   owner: iuc
   revisions:
   - acb100bdf203
   - e6b1ec7c7e10
+  - f59637e2b22a
   tool_panel_section_label: Multiple Alignments
 - name: hal_halvalidate
   owner: iuc
   revisions:
   - 0228d26fb499
   - 239d1770c79f
+  - c9572c9bedbf
   tool_panel_section_label: Multiple Alignments
 - name: hal_halwiggleliftover
   owner: iuc
   revisions:
   - 239eb3c34efd
+  - 652ddaa705fe
   - 9a0c65d6cfe2
   tool_panel_section_label: Multiple Alignments
 - name: hal_maf2hal
   owner: iuc
   revisions:
   - 8af265f90d58
+  - 8bb240b9cb90
   - d91c18c88d74
   tool_panel_section_label: Multiple Alignments
 - name: paffy_add_mismatches
@@ -9980,6 +10286,7 @@ tools:
   - 521bcbb5aa16
   - 56de4ac77c41
   - 5c9cb302c242
+  - 6b057f78526e
   - a3c79d2b1041
   - aedf555ab7d5
   - ce13bea1e11e
@@ -10009,6 +10316,7 @@ tools:
   - 0cdcf7e99b62
   - 10fc1d5850a8
   - 1196fc76fdc2
+  - 152e01ce882f
   - 15c0c0d90c3f
   - 20d92dc4c6cb
   - 60f307965815
@@ -11451,6 +11759,7 @@ tools:
   revisions:
   - 5975e7bd2cde
   - 5c75bd7503fe
+  - c479bc9a8f81
   tool_panel_section_label: Proteomics
 - name: prot_scriber
   owner: iuc
@@ -11591,10 +11900,12 @@ tools:
   owner: iuc
   revisions:
   - 72f3a333f155
+  - 7a066f854f35
   tool_panel_section_label: RAD-seq
 - name: stacks_assembleperead
   owner: iuc
   revisions:
+  - 38e91d8be67c
   - 38ecfb8d52c6
   - bc108981ca68
   - fdbed68f179f
@@ -11606,24 +11917,28 @@ tools:
   - 1bd61efeff47
   - 40cde06ae34a
   - 5bd1418f4227
+  - 8cb86eb7dac1
   tool_panel_section_label: RAD-seq
 - name: stacks_denovomap
   owner: iuc
   revisions:
   - 48b49c5b3427
   - b8827c571fbd
+  - c538f98f8091
   - fdbcc560c691
   tool_panel_section_label: RAD-seq
 - name: stacks_genotypes
   owner: iuc
   revisions:
   - 62a4b8e5e139
+  - 8f727d4a0e43
   - ccadf9b291cd
   - dbe3901aace2
   tool_panel_section_label: RAD-seq
 - name: stacks_populations
   owner: iuc
   revisions:
+  - 2d61833dd0fe
   - 45db1ba16163
   - 47e83073b7a1
   - 95286af4139b
@@ -11636,6 +11951,7 @@ tools:
   revisions:
   - 343073e3b095
   - 5d12647ff71f
+  - a4c952fe048e
   - eded025438db
   tool_panel_section_label: RAD-seq
 - name: stacks_pstacks
@@ -11643,10 +11959,12 @@ tools:
   revisions:
   - 0f16a6c30085
   - a9ff3d0184b8
+  - aea40f9ccf39
   tool_panel_section_label: RAD-seq
 - name: stacks_refmap
   owner: iuc
   revisions:
+  - 38d6bd8124fc
   - 8b6f471264f0
   - ba76bd1eef47
   - d7a482f44e08
@@ -11657,10 +11975,12 @@ tools:
   - 33e11cb7d404
   - 77f5db795774
   - 8479d9a67998
+  - ac0f18b54356
   tool_panel_section_label: RAD-seq
 - name: stacks_sstacks
   owner: iuc
   revisions:
+  - 298e819fb344
   - 563af4497055
   - 96de7538bf0c
   - e880ddd2d8fa
@@ -11669,6 +11989,7 @@ tools:
   owner: iuc
   revisions:
   - 4cce81af50a8
+  - b5109fabf739
   - c2e3eca527c2
   tool_panel_section_label: RAD-seq
 - name: arriba
@@ -12291,6 +12612,7 @@ tools:
   - 214546df3ecd
   - 5d5fe5659252
   - 6bccf5f85f92
+  - 7505f6dae719
   - 923f6a60c92e
   tool_panel_section_label: RNA Analysis
 - name: seurat_integrate
@@ -12301,10 +12623,12 @@ tools:
   - 7704fb998596
   - 7c728a178c4d
   - ade6d8b67576
+  - ceda1673f63d
   tool_panel_section_label: RNA Analysis
 - name: seurat_reduce_dimension
   owner: iuc
   revisions:
+  - 426a94b51916
   - 46ed93e8da30
   - 54ee3884e7ca
   - 58fc93d11a9f
@@ -12315,6 +12639,7 @@ tools:
 - name: seurat_create
   owner: iuc
   revisions:
+  - 3672004ffdfb
   - a7af4acac32c
   - ac5f8c583cba
   - ad302917ecb9
@@ -12329,6 +12654,7 @@ tools:
   - 6154937135c7
   - 83f3879b10e8
   - 98bb79188c3f
+  - b2818b72ebf9
   - c520f64ffd57
   - fee4b4eb0ef5
   tool_panel_section_label: RNA Analysis
@@ -12336,6 +12662,7 @@ tools:
   owner: iuc
   revisions:
   - 228ac6864e64
+  - 4a9e77e48da6
   - 4ec52a83ec82
   - bae409fc946d
   - dde965aee073
@@ -12347,6 +12674,7 @@ tools:
   - 0db84eba4b55
   - 110994732ae2
   - 51eb02d9b17a
+  - 6f9b445c3e13
   - 8156af6b430c
   - b70382a113e1
   tool_panel_section_label: RNA Analysis
@@ -13112,6 +13440,7 @@ tools:
 - name: cramino
   owner: iuc
   revisions:
+  - 63e6efc2b344
   - 88f50c5c8ae4
   tool_panel_section_label: SAM/BAM
 - name: nugen_nudup
@@ -13174,6 +13503,7 @@ tools:
 - name: ena_webin_cli
   owner: iuc
   revisions:
+  - 29cb8066fa25
   - 361a6693aa25
   - 93fac0ae859f
   - c9f87770ba8f
@@ -13182,6 +13512,7 @@ tools:
   owner: iuc
   revisions:
   - 1f6c780a2635
+  - 67ba0cf35a00
   - 95f606f2553d
   - 9807b49770c4
   - aceae6f67857
@@ -13191,6 +13522,7 @@ tools:
   owner: iuc
   revisions:
   - 0d3296677452
+  - 2acc36906ba5
   - 2adfc39ffbac
   - ad593d73a014
   - b6e4986ba918
@@ -13200,6 +13532,7 @@ tools:
   owner: iuc
   revisions:
   - a9c99d2d3063
+  - b4c77057cebc
   - bc396bd25374
   - c5928c28e2f0
   - cd2bdf546912
@@ -13282,6 +13615,7 @@ tools:
   - 87d9511249cf
   - 8b9bf8b5157a
   - a9ab1b0a00dd
+  - ba87dc6946a1
   - c0b037b12765
   - d99a178d1ab5
   - e1c3c2f2a834
@@ -13302,6 +13636,7 @@ tools:
   - 8f8c0fdd625d
   - 93dd15e13e6a
   - a61350ab6563
+  - a82bed364e1a
   - b5c7ba11401d
   - cfc3f5a57dc6
   - d0a337ddf062
@@ -13320,6 +13655,7 @@ tools:
   - 688357ad5e61
   - 6f0d0c784f09
   - 70f5f1fee692
+  - 8d71879034eb
   - 9301df6f892d
   - a54b3bac44aa
   - afe044e6bc93
@@ -13336,6 +13672,7 @@ tools:
   - 3d748954434b
   - 4000634ece52
   - 43cb7b5a6fe7
+  - 4f52a1835164
   - 637e50759b72
   - 6db1b06e6bbb
   - 9bd945a03d7b
@@ -13371,6 +13708,7 @@ tools:
 - name: modify_loom
   owner: iuc
   revisions:
+  - 03a479581820
   - 0ee9395e1eb2
   - 27f120c69246
   - 4b0adaa31c95
@@ -13467,6 +13805,7 @@ tools:
   - 38db3fef7aad
   - 49ce1315722c
   - 4d8f983cd751
+  - 635795e8e2d4
   - 6acb08931836
   - 6f83f8fd381f
   - 77b91b9bdf52
@@ -13486,6 +13825,7 @@ tools:
   revisions:
   - 0a6de5e65992
   - 277313130da5
+  - 28fca3c7f00d
   - 2d02d9702d3a
   - 2e6029e47eb5
   - 3c86f71498bc
@@ -13525,6 +13865,7 @@ tools:
   - cc0596ccfa4c
   - cc0deb593fc8
   - d86cb2ce311b
+  - f096e702f7d4
   - f54f0f0598ad
   tool_panel_section_label: Single-cell
 - name: scanpy_normalize
@@ -13545,6 +13886,7 @@ tools:
   - ab55fe8030b6
   - c13b10841210
   - c9cb76cf8d6c
+  - cce57eeeaa54
   - d7ea9b5e6df1
   - d844935c906c
   - e639abb0de92
@@ -13556,6 +13898,7 @@ tools:
   - 0185bd174ea0
   - 1072ce66b426
   - 16a1c3122996
+  - 3560333de511
   - 397d2c97af05
   - 40812a65a78b
   - 4bfb75bb7c8e
@@ -13579,6 +13922,7 @@ tools:
   revisions:
   - 00305dc2dd6f
   - 1849d1a3b69e
+  - 1d5d61a8f47b
   - 215733a383f2
   - 44b07303ee62
   - 458d4ab0f894
@@ -13669,6 +14013,7 @@ tools:
 - name: spapros_selection
   owner: iuc
   revisions:
+  - 6c7adf18b2e2
   - a10f0b0a7f48
   - c7527212b66b
   - d72bd6516719
@@ -13679,6 +14024,7 @@ tools:
   - 069a5b48eae0
   - 0c1b0a3b19df
   - 10f1917ee20d
+  - 2c8131aacaa2
   tool_panel_section_label: Single-cell
 - name: episcanpy_build_matrix
   owner: iuc
@@ -13772,6 +14118,7 @@ tools:
   owner: iuc
   revisions:
   - be7c0c692879
+  - d1b55b40751f
   - ddbace8f3277
   - f8fc750bf8c3
   tool_panel_section_label: Single-cell
@@ -13828,6 +14175,7 @@ tools:
   owner: iuc
   revisions:
   - 3a5a4f10cef3
+  - c157ecd8fddc
   tool_panel_section_label: Single-cell
 - name: celltypist
   owner: iuc
@@ -14296,6 +14644,7 @@ tools:
   - 0f087051441e
   - 2c372041ed8c
   - 4f7a47e3857c
+  - 56b2ff2b3eb0
   - 8a2e296c07ef
   - 8a885a1a92ea
   - af15465b9923
@@ -14313,6 +14662,7 @@ tools:
   - 21687e35f066
   - 22637b1a55bf
   - 5e9fb41c56a4
+  - 6ee0065a5eef
   - 89be90465e11
   - a531317a3527
   - b03984136ce4
@@ -14327,6 +14677,7 @@ tools:
   - 0238f68ad641
   - 2b7e7aa56527
   - 3a7084316a6e
+  - 55b81de8596e
   - 61dfbc82ffc8
   - 635532ff1ac9
   - 75a85c76c9c6
@@ -14343,6 +14694,7 @@ tools:
   - 05f317e50e61
   - 2844fbbcaa92
   - 3d0090b86c7a
+  - 65595c20844e
   - 6b6c992d3a14
   - 74303445f6bd
   - 81426b3cf18b
@@ -14353,6 +14705,7 @@ tools:
   owner: iuc
   revisions:
   - 1829900b5dcd
+  - 1df5daae11ed
   - 2363ef414c9b
   - 5490a1c40d58
   - 8aa352093d73
@@ -14373,6 +14726,7 @@ tools:
   - 04aa97fc125c
   - 1137ce8efc1e
   - 348cd212dbad
+  - 407be6744cd4
   - 506cb7ed2a11
   - 685f181d5378
   - 9b29129fb491
@@ -14387,6 +14741,7 @@ tools:
   - 4bbdf586aeff
   - 55c0e906c14c
   - 68736d355615
+  - 6b6eaa54a4ff
   - 7887b9d94c05
   - cfd81f17580b
   - de68c11034f6
@@ -14398,6 +14753,7 @@ tools:
   - 039ea3f1dea9
   - 13fe5ac0fe2e
   - 1da985043619
+  - 52e80e381c79
   - 633588f5cf1b
   - 64a8f7dae3ad
   - 6c790a091c7c
@@ -14410,6 +14766,7 @@ tools:
 - name: bcftools_filter
   owner: iuc
   revisions:
+  - 166d21fae98e
   - 1c7dee9f0bf8
   - 277719af4dd7
   - 33bd9301568c
@@ -14431,6 +14788,7 @@ tools:
   - 7b4454382d39
   - 9243f0e24906
   - a29a2f40b665
+  - b303ce48d7d3
   - d1ffe13f696e
   tool_panel_section_label: Variant Calling
 - name: bcftools_isec
@@ -14445,6 +14803,7 @@ tools:
   - 6de9e8a3619b
   - 81e4014fa809
   - 97d19c008d15
+  - 9f504b8ef13e
   - d7d1663559e9
   tool_panel_section_label: Variant Calling
 - name: bcftools_merge
@@ -14456,6 +14815,7 @@ tools:
   - 5b006286a458
   - 7cb9d0f396c3
   - 86296490704e
+  - 8a617658cabe
   - b7b097acc0b1
   - b931e65638b8
   - d3286f971e89
@@ -14470,6 +14830,7 @@ tools:
   - 43f0efd586c4
   - 56556e1267de
   - 5660b21a0dbd
+  - 61b171ed53b5
   - a0c219ecb5e7
   - cd06642e9c20
   - ce9396ddcb2b
@@ -14480,6 +14841,7 @@ tools:
   revisions:
   - 021693fdadaa
   - 19905c025d2a
+  - 1b9d272d667b
   - 262d695b5456
   - 271965b55437
   - 48291658fdf6
@@ -14496,6 +14858,7 @@ tools:
   owner: iuc
   revisions:
   - 09694f0edd75
+  - 0ef0c12d7187
   - 51d28b4d3a04
   - 54def72f84b2
   - 62dc969ef973
@@ -14509,6 +14872,7 @@ tools:
 - name: bcftools_plugin_fixploidy
   owner: iuc
   revisions:
+  - 63f55d6d027d
   - c72d6d81f3c2
   - f203ea355bc8
   - f62897ab1008
@@ -14516,6 +14880,7 @@ tools:
 - name: bcftools_plugin_fill_tags
   owner: iuc
   revisions:
+  - 126441030fe2
   - 26657b72001e
   - 726af0d7c6ec
   - fea209b23f19
@@ -14525,6 +14890,7 @@ tools:
   revisions:
   - 3eb41c42dad2
   - 69ad30be1a8b
+  - daacf86ef5c5
   - ecb9cfd7b005
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_counts
@@ -14533,12 +14899,14 @@ tools:
   - 64e76575fb9a
   - 77ef94662f08
   - ade0d3c3ec1c
+  - f2f5d45e3bca
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_frameshifts
   owner: iuc
   revisions:
   - 03e6fb76e969
   - 0505a687ac58
+  - 2b008b4a9eb2
   - 3c6952a2b0e4
   - 4517996e7c99
   - 77877eec9e8b
@@ -14553,6 +14921,7 @@ tools:
   revisions:
   - 433f1673736a
   - 793ae03deb13
+  - be4ec896d051
   - fe8a50b18a1a
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_impute_info
@@ -14560,6 +14929,7 @@ tools:
   revisions:
   - 0191cb8fb3da
   - 42345cc2c76e
+  - 62a46e731ea1
   - b6a0766aec3b
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_setgt
@@ -14571,6 +14941,7 @@ tools:
   - 40daf124be88
   - 76609128aef7
   - a730269af659
+  - b50ea3467c57
   - d4fb37427a61
   - f319f4089d5e
   tool_panel_section_label: Variant Calling
@@ -14580,6 +14951,7 @@ tools:
   - 19bc0b6f6bc8
   - 3b6cd8086498
   - 527c286bda7e
+  - 57b85482198e
   - 66682ee970c6
   - 70276425d001
   - 7b71281eb0ca
@@ -14595,6 +14967,7 @@ tools:
   - 5fce85148ed1
   - 623fa53e4208
   - a9f66225bacd
+  - caa6224bafa9
   - e53501abf992
   - f64e7ca2efd2
   - fc19c09a8beb
@@ -14603,6 +14976,7 @@ tools:
   owner: iuc
   revisions:
   - 2261ddc23215
+  - 318fe1d30b8f
   - 42ea0834eacb
   - fb631fd605e8
   tool_panel_section_label: Variant Calling
@@ -14613,6 +14987,7 @@ tools:
   - 4db0695a6fc7
   - 79489d5685dd
   - a0b1c0bdfa5a
+  - aa3b39d2a7f6
   - b69c8f031de3
   - b7432d10bd2d
   - b7be725976b6
@@ -14627,6 +15002,7 @@ tools:
   - 427e353bf26f
   - 4d44109ae1f8
   - 6a636d58dfc2
+  - 6b8dc8b2e22f
   - 78cd8b69da4c
   - acfd6984d130
   - f44f646aa172
@@ -14639,6 +15015,7 @@ tools:
   - 4d3ce9dc1525
   - 591cc8518033
   - 7aea930ab6cc
+  - 89a5368babd2
   - 999c1918479b
   - b17394940c7a
   - d87658262215
@@ -14656,6 +15033,7 @@ tools:
   - 2a7d7ee53975
   - 38d75661c235
   - 3ca3de4e5291
+  - 45076ee0438a
   - 59fa8742285e
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_mendelian
@@ -14664,6 +15042,7 @@ tools:
   - a54d72e559a8
   - e52c0cfa25c4
   - eed37e76acd1
+  - f85eb1b3d863
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_dosage
   owner: iuc
@@ -14671,6 +15050,7 @@ tools:
   - 0c50683a9c94
   - 46727367e2f5
   - 66520720289f
+  - 7e177dfd2ad0
   tool_panel_section_label: Variant Calling
 - name: bcftools_plugin_tag2tag
   owner: iuc
@@ -14678,6 +15058,7 @@ tools:
   - 4e4f9c001b11
   - 9268b0ad92af
   - 95e370911d4c
+  - a3e05c1e6c1f
   tool_panel_section_label: Variant Calling
 - name: beacon2_csv2xlsx
   owner: iuc
@@ -15184,6 +15565,7 @@ tools:
   - 53ce8be43212
   - d90f9190eb27
   - f41a1e03538b
+  - f4ffa507c13f
   - fb0bb7174530
   - fd2d6e035c3f
   tool_panel_section_label: Variant Calling
@@ -15191,6 +15573,7 @@ tools:
   owner: iuc
   revisions:
   - 9044d3880269
+  - 99c497575c8f
   - b9eca2140d18
   tool_panel_section_label: Variant Calling
 - name: gatk4_base_recalibrator
@@ -15198,17 +15581,20 @@ tools:
   revisions:
   - 26845c4e5f64
   - 7d3db4106da8
+  - eb38a7716bc9
   tool_panel_section_label: Variant Calling
 - name: gatk4_applybqsr
   owner: iuc
   revisions:
   - 0d5ce8fa361c
+  - 35ceddabbdf5
   - 6940c0b8468e
   tool_panel_section_label: Variant Calling
 - name: gatk4_haplotype_caller
   owner: iuc
   revisions:
   - 4ab9f9dcfb0e
+  - 7544bf7337a7
   - c439e1f317a2
   tool_panel_section_label: Variant Calling
 - name: genehunter_modscore
@@ -15504,6 +15890,7 @@ tools:
   owner: iuc
   revisions:
   - 28b9809c4002
+  - ef745553b2d0
   tool_panel_section_label: Variant Calling
 - name: ucsc_fatovcf
   owner: iuc
@@ -15593,6 +15980,7 @@ tools:
   - 2c526639f63c
   - 4f3c5e634679
   - 7b2ee758de86
+  - 8e0588b091a9
   - c192a2c7ef00
   - cdcaa40e5e45
   - ecc7758d828f
@@ -16076,6 +16464,7 @@ tools:
   - 0909621d9031
   - 927e55d1aa97
   - b5411b5e8259
+  - cd9c30daf4e0
   tool_panel_section_label: Virology
 - name: irma
   owner: iuc
@@ -16334,6 +16723,7 @@ tools:
   owner: iuc
   revisions:
   - 71c994a11f71
+  - 7e9d81e30fba
 - name: data_manager_snpsift_dbnsfp
   owner: iuc
   revisions:
@@ -16624,6 +17014,7 @@ tools:
   - 13846689db6b
   - 1df18470e3d0
   - 279ce0d93d53
+  - 32713227099b
   - '422207876644'
   - 4b4dead87318
   - 5e379358c023
@@ -16636,6 +17027,7 @@ tools:
   - 6a63c1d832db
   - 78f776370dfb
   - 8579d74e740b
+  - 90facd131ffc
   - b7d8a8202ad6
   - c46d33411495
   - c6c1a0cfb9e1
@@ -16654,6 +17046,7 @@ tools:
   - 7897a5cadcf5
   - b581ea4908ae
   - c4bcde2c17d0
+  - cbbdbd0c8402
   - daefbae2aacf
   - e88cf5618b40
   - efe13e94f70d
@@ -16664,6 +17057,7 @@ tools:
   - 0da51d43d4f8
   - 254408bfc5c0
   - 2de209fb390b
+  - 4c951c1648a3
   - 5c12e5d57e53
   - 79720105f8c0
   - 916bfd9924ff
@@ -16680,6 +17074,7 @@ tools:
   - 41a4d8c9d6a2
   - 67dbdf5e7a7a
   - 89ca62980a2e
+  - 90a61dab8fc1
   - 9f4451d9d542
   - a3349c105bd0
   - a7d1d77e7cc3
@@ -16689,6 +17084,7 @@ tools:
   owner: iuc
   revisions:
   - 06f8d9ba09cd
+  - 0f5a2ec7db36
   - 50d8252d6167
   - 7ff4f61789de
   - 82fb756e71cf
@@ -16708,6 +17104,7 @@ tools:
   - 0b7d9818713b
   - 3b9226db8ab6
   - 442b6a2e57f4
+  - 46696d2348d0
   - 626016c1acdf
   - a01453baaf5e
   - c0103ea608fc
@@ -16715,6 +17112,7 @@ tools:
 - name: dimet_pca_plot
   owner: iuc
   revisions:
+  - 037fbfee083c
   - 23f87b8cc62b
   - 76c2567165fa
   - 952808ffa842
@@ -16730,6 +17128,7 @@ tools:
   revisions:
   - 40edef7d7f74
   - abfb86f53907
+  - af20ceacd0c7
   - b1a9eddf73d9
   - b856fcb1346e
   - b97f326c055d
@@ -16744,6 +17143,7 @@ tools:
   revisions:
   - '265543358207'
   - 42893ae7cf54
+  - 5034a45210ee
   - 89e637c99bed
   - 970f1754e88c
   - ed01c0809ae8

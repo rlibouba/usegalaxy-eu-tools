@@ -1171,6 +1171,7 @@ tools:
 - name: rgrnastar
   owner: iuc
   revisions:
+  - 090ac6a3da21
   - 0a563fd2f22e
   - 39bde80cd248
   - 3ea5a2a63fa2
@@ -2155,6 +2156,7 @@ tools:
   - 21687e35f066
   - 22637b1a55bf
   - 5e9fb41c56a4
+  - 6ee0065a5eef
   - 89be90465e11
   - a531317a3527
   - b03984136ce4
@@ -2640,6 +2642,7 @@ tools:
 - name: stacks_sstacks
   owner: iuc
   revisions:
+  - 298e819fb344
   - 563af4497055
   - 96de7538bf0c
   - e880ddd2d8fa
@@ -2648,6 +2651,7 @@ tools:
   owner: iuc
   revisions:
   - 62a4b8e5e139
+  - 8f727d4a0e43
   - ccadf9b291cd
   - dbe3901aace2
   tool_panel_section_label: RAD-seq
@@ -2656,17 +2660,20 @@ tools:
   revisions:
   - 48b49c5b3427
   - b8827c571fbd
+  - c538f98f8091
   - fdbcc560c691
   tool_panel_section_label: RAD-seq
 - name: stacks_ustacks
   owner: iuc
   revisions:
   - 4cce81af50a8
+  - b5109fabf739
   - c2e3eca527c2
   tool_panel_section_label: RAD-seq
 - name: stacks_assembleperead
   owner: iuc
   revisions:
+  - 38e91d8be67c
   - 38ecfb8d52c6
   - bc108981ca68
   - fdbed68f179f
@@ -2677,11 +2684,13 @@ tools:
   revisions:
   - 343073e3b095
   - 5d12647ff71f
+  - a4c952fe048e
   - eded025438db
   tool_panel_section_label: RAD-seq
 - name: stacks_refmap
   owner: iuc
   revisions:
+  - 38d6bd8124fc
   - 8b6f471264f0
   - ba76bd1eef47
   - d7a482f44e08
@@ -2692,6 +2701,7 @@ tools:
   - 1bd61efeff47
   - 40cde06ae34a
   - 5bd1418f4227
+  - 8cb86eb7dac1
   tool_panel_section_label: RAD-seq
 - name: stacks_rxstacks
   owner: iuc
@@ -2699,16 +2709,19 @@ tools:
   - 33e11cb7d404
   - 77f5db795774
   - 8479d9a67998
+  - ac0f18b54356
   tool_panel_section_label: RAD-seq
 - name: stacks_pstacks
   owner: iuc
   revisions:
   - 0f16a6c30085
   - a9ff3d0184b8
+  - aea40f9ccf39
   tool_panel_section_label: RAD-seq
 - name: stacks_populations
   owner: iuc
   revisions:
+  - 2d61833dd0fe
   - 45db1ba16163
   - 47e83073b7a1
   - 95286af4139b
